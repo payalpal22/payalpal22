@@ -33,6 +33,6 @@ Here are some ideas to get you started:
 
 <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
 
-<img src="https://img.shields.io/badge/Agile-2496ED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Agile%20Methodology-2496ED?style=for-the-badge&logoColor=white" alt="Agile Methodology" />
 
 <img src="https://img.shields.io/badge/Manual%20Testing-4CAF50?style=for-the-badge" />
