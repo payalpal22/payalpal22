@@ -45,3 +45,56 @@ Here are some ideas to get you started:
 </p>
 
 
+<h2>Tech Stack</h2>
+<hr>
+
+<h3>Languages & Technologies</h3>
+
+<table align="center">
+  <tr>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=java" width="60"/><br>
+      <b>Java</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=py" width="60"/><br>
+      <b>Python</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=html" width="60"/><br>
+      <b>HTML5</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=css" width="60"/><br>
+      <b>CSS3</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=postgres" width="60"/><br>
+      <b>SQL</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=git" width="60"/><br>
+      <b>Git</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=github" width="60"/><br>
+      <b>GitHub</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=vscode" width="60"/><br>
+      <b>VS Code</b>
+    </td>
+  </tr>
+</table>
+
+<h3> Software Testing Skills</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Agile_Methodology-2196F3?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Manual_Testing-4CAF50?style=for-the-badge"/>
+</p>
+
+
