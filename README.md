@@ -44,6 +44,6 @@ Here are some ideas to get you started:
   <img src="https://img.shields.io/badge/Manual_Testing-4CAF50?style=for-the-badge&logoColor=white" />
 </p>
 
-
-
-
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
