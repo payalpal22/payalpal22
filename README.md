@@ -52,6 +52,10 @@ Here are some ideas to get you started:
 <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
 </p>
 <h3>DevOps</h3>
+<td align="center" width="140">
+  <img src="https://skillicons.dev/icons?i=docker" width="60"/><br>
+  <b>Docker</b>
+</td>
 <h3>AI</h3>
 
 
