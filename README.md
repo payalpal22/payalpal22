@@ -59,4 +59,94 @@ Here are some ideas to get you started:
 <h3>AI</h3>
 
 
+<h2>Skill Tree (Tech Stack)</h2>
 
+<h3>Languages</h3>
+<table>
+  <tr>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=java" width="60"/><br>
+      <b>Java</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=py" width="60"/><br>
+      <b>Python</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=html" width="60"/><br>
+      <b>HTML5</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=css" width="60"/><br>
+      <b>CSS3</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=postgres" width="60"/><br>
+      <b>SQL</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=js" width="60"/><br>
+      <b>JavaScript</b>
+    </td>
+  </tr>
+</table>
+
+<h3>Software Testing Skills</h3>
+<table>
+  <tr>
+    <td align="center" width="140">
+      <img src="https://cdn.simpleicons.org/jira/0052CC" width="60"/><br>
+      <b>Jira</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://img.shields.io/badge/Agile-2196F3?style=for-the-badge" /><br>
+      <b>Agile Methodology</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://img.shields.io/badge/Testing-4CAF50?style=for-the-badge" /><br>
+      <b>Manual Testing</b>
+    </td>
+  </tr>
+</table>
+
+<h3>Frontend</h3>
+<table>
+  <tr>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=html" width="60"/><br>
+      <b>HTML5</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=css" width="60"/><br>
+      <b>CSS3</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=js" width="60"/><br>
+      <b>JavaScript</b>
+    </td>
+  </tr>
+</table>
+
+<h3>Backend</h3>
+<table>
+  <tr>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=nodejs" width="60"/><br>
+      <b>Node.js</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=express" width="60"/><br>
+      <b>Express.js</b>
+    </td>
+  </tr>
+</table>
+
+<h3>DevOps</h3>
+<table>
+  <tr>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=docker" width="60"/><br>
+      <b>Docker</b>
+    </td>
+  </tr>
+</table>
