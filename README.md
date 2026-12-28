@@ -45,7 +45,10 @@ Here are some ideas to get you started:
   <img src="https://img.shields.io/badge/Agile_Methodology-2196F3?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Manual_Testing-4CAF50?style=for-the-badge&logoColor=white" />
 </p>
-
+<p>Frontend</p>
+<p>Backend</p>
+<p>DevOps</p>
+<p>AI</p>
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
