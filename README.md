@@ -34,27 +34,27 @@ Here are some ideas to get you started:
 <table>
   <tr>
     <td align="center" width="140">
-      <img src="https://skillicons.dev/icons?i=java" width="60"/><br>
+      <img src="https://skillicons.dev/icons?i=java" width="30"/><br>
       <b>Java</b>
     </td>
     <td align="center" width="140">
-      <img src="https://skillicons.dev/icons?i=py" width="60"/><br>
+      <img src="https://skillicons.dev/icons?i=py" width="30"/><br>
       <b>Python</b>
     </td>
     <td align="center" width="140">
-      <img src="https://skillicons.dev/icons?i=html" width="60"/><br>
+      <img src="https://skillicons.dev/icons?i=html" width="30"/><br>
       <b>HTML5</b>
     </td>
     <td align="center" width="140">
-      <img src="https://skillicons.dev/icons?i=css" width="60"/><br>
+      <img src="https://skillicons.dev/icons?i=css" width="30"/><br>
       <b>CSS3</b>
     </td>
     <td align="center" width="140">
-      <img src="https://skillicons.dev/icons?i=postgres" width="60"/><br>
+      <img src="https://skillicons.dev/icons?i=postgres" width="30"/><br>
       <b>SQL</b>
     </td>
     <td align="center" width="140">
-      <img src="https://skillicons.dev/icons?i=js" width="60"/><br>
+      <img src="https://skillicons.dev/icons?i=js" width="30"/><br>
       <b>JavaScript</b>
     </td>
   </tr>
